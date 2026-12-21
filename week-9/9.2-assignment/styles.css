@@ -1,0 +1,35 @@
+/*
+  AI-Generated CSS
+
+  Author: Makinna Campbell
+  Date: 12.20.26
+  Filename: styles.css
+*/
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 30px;
+}
+
+h1 {
+  color: #333;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #4b79a1;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#book-list {
+  margin-top: 20px;
+}
+
+.book {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
